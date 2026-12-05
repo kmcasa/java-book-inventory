@@ -1,0 +1,20 @@
+The Hobbit;Tolkien, J. R. R.;George Allen & Unwin;1937;9780547928227;14.99;8
+To Kill a Mockingbird;Lee, Harper;J. B.Lippincott & Co.;1960;9780061120084;12.50;0
+1984;Orwell, George;Secker & Warburg;1949;9780451524935;9.99;1
+Pride and Prejudice;Austen, Jane;T. Egerton;1813;9780141439518;7.25;3
+The Great Gatsby;Fitzgerald, F. Scott;Charles Scribner’s Sons;1925;9780743273565;10.00;2
+Fahrenheit451;Bradbury, Ray;Ballantine Books;1953;9781451673319;11.49;5
+The Catcher in the Rye;Salinger, J. D.;Little, Brown and Company;1951;9780316769488;8.75;1
+Moby-Dick;Melville, Herman;Harper & Brothers;1851;9781503280786;13.95;4
+The Lord of the Rings: The Fellowship of the Ring;Tolkien, J. R. R.;Allen &Unwin;1954;9780544003415;18.99;6
+The Lion, the Witch and the Wardrobe;Lewis, C. S.;Geoffrey Bles;1950;9780064471046;8.99;0
+Brave New World;Huxley, Aldous;Chatto & Windus;1932;9780060850524;10.25;2
+Jane Eyre;Brontë, Charlotte;Smith, Elder & Co.;1847;9780141441146;9.50;7
+The Book Thief;Zusak, Markus;Picador;2005;9780375842207;15.00;1
+The Alchemist;Coelho, Paulo;HarperTorch;1988;9780061122415;12.99;10
+Little Women;Alcott, Louisa May;Roberts Brothers;1868;9780147514011;6.99;3
+The Hitchhiker’s Guide to the Galaxy;Adams, Douglas;Pan Books;1979;9780345391803;14.50;2
+A Tale of Two Cities;Dickens,Charles;Chapman & Hall;1859;9780141439600;7.99;1
+The Color Purple;Walker, Alice;Harcourt Brace Jovanovich;1982;9780156028356;11.75;0
+The Old Man and the Sea;Hemingway,Ernest;Charles Scribner’s Sons;1952;9780684801223;9.25;4
+Where the Wild Things Are;Sendak, Maurice;Harper & Row;1963;9780060254926;16.00;1
